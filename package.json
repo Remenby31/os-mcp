@@ -1,0 +1,22 @@
+{
+  "name": "claude-code-mcp-server",
+  "version": "1.0.0",
+  "description": "Serveur MCP avec des outils pour utiliser Claude Code dans le système",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "start:custom": "node src/index.js --port=3002",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  },
+  "keywords": [
+    "mcp",
+    "claude-code",
+    "tools"
+  ],
+  "author": "",
+  "license": "MIT"
+}
